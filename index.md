@@ -1,13 +1,13 @@
 ---
 layout: default
 title: Guillermo Gonzalez
-date: 2026-08-05
+date: 2026-09-30
 author: Guillermo Gonzalez
 ---
 
 # Guillermo Gonzalez
 
-&emsp; Hello there! I am Guillermo Gonzalez, a sophomore studying Engineering Technology at the University of North Alabama. I don't really know what to put here, but I usually overthink things - so maybe this is a change. Overall, I try to live a simple, minimalistic life: some things I enjoy include watching movies, working out, napping, general learning, internet scrolling, and just doing nothing.
+&emsp; Hello there! I am Guillermo Gonzalez, a sophomore studying Engineering Technology at the University of North Alabama. I don't really know what to put here, but I usually overthink things - so maybe this is a change. Overall, I try to live a simple, minimalistic life: some things I enjoy include watching movies, general learning, napping, internet scrolling, and just doing nothing.
 
 ---
 
