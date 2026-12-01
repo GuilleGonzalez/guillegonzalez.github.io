@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Guillermo Gonzalez
-date: 2026-09-30
+date: 2026-12-01
 author: Guillermo Gonzalez
 ---
 
@@ -13,13 +13,13 @@ author: Guillermo Gonzalez
 
 ### Primary Profiles
 
-- <a href="https://www.linkedin.com/in/guille-gonzalez/" target="_blank">LinkedIn</a> - With 2.5k+ followers, I guess I am pretty established (though connections/followers often mean little). 
-- <a href="https://leetcode.com/guillegonzalez/" target="_blank">LeetCode</a> - It is my favorite place to solve coding problems and compete in contests (my rating is currently in the top quarter). 
+- <a href="https://www.linkedin.com/in/guille-gonzalez/" target="_blank">LinkedIn</a> - With 4k+ followers, I guess I am pretty established (though connections/followers often mean little). 
+- <a href="https://leetcode.com/guillegonzalez/" target="_blank">LeetCode</a> - It is my favorite place to solve coding problems and compete in contests (my rating is currently in the top third). 
 - <a href="https://guillegonzalez.itch.io/" target="_blank">Games &amp; Simulations</a> - From my time as a game developer, there are still twelve projects up, ranging from okay to ultra boring.
-- <a href="https://www.youtube.com/@guillegonzalez" target="_blank">YouTube</a> - With 180+ subscribers and 120k+ total views, a handful of videos are still public from when I was a game developer.
+- <a href="https://www.youtube.com/@guillegonzalez" target="_blank">YouTube</a> - With 180+ subscribers and 125k+ total views, a handful of videos are still public from when I was a game developer.
 - <a href="https://monkeytype.com/profile/guillegonzalez" target="_blank">Monkeytype</a> - Hovering in the 70-90 WPM range for everyday tasks, touch typing just feels like something I could not live without.
-- <a href="https://www.chess.com/member/guillegonzalez2025/stats" target="_blank">Chess.com</a> - Thanks to being taught chess at a young age, I am in the top 5% of players across multiple time formats on this site.
-- <a href="https://lichess.org/@/guillegonzalez2025" target="_blank">Lichess</a> - On this more competitive chess site, I rank in the top 20/25% for faster games and in the top 10% for 10-minute games.
+- <a href="https://www.chess.com/member/guillegonzalez2025/stats" target="_blank">Chess.com</a> - Thanks to being taught chess at a young age, I am in the top 3% of players across multiple time formats on this site.
+- <a href="https://lichess.org/@/guillegonzalez2025" target="_blank">Lichess</a> - On this more competitive chess site, I rank in the top 20% for faster games and in the top 8% for longer games.
 - <a href="https://www.instagram.com/theguillegonzalez/" target="_blank">Instagram</a> &amp; <a href="https://www.facebook.com/people/Guillermo-Gonzalez/pfbid02sHPuaL88j7HkyCF5JGw5q12CBiGq76GMb881jUre3b9YWJHHnP8LJxFD9VBH6oyxl/" target="_blank">Facebook</a> - While really just a content consumer, if you know me/want to get connected, feel free to reach out.
 
 ---
